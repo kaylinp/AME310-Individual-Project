@@ -298,3 +298,44 @@ section[data-testid="stSidebar"] [data-testid="stButtonGroup"] button { padding-
 .mstrip { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 16px; margin:0 0 10px; }
 .mstrip .k { font-size:.72rem; letter-spacing:.16em; font-weight:800; color:var(--gold); }
 .mstrip .t { font-size:1.25rem; font-weight:760; } .mstrip .t b { color:var(--gold); }
+
+/* =====================================================================================
+   THEME-PROOF COLOURS: the app is designed dark. If a viewer's Streamlit setting is "Light"
+   (or the .streamlit/config.toml theme is missing on the server), Streamlit paints dark text,
+   which vanished on our dark backgrounds. These rules pin every surface and text colour.
+   ===================================================================================== */
+html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], .main { background: var(--ink) !important; color: var(--text) !important; color-scheme: dark; }
+header[data-testid="stHeader"], header[data-testid="stHeader"] * { color: var(--text) !important; }
+header[data-testid="stHeader"] { background: rgba(19,27,38,0.95) !important; }
+header[data-testid="stHeader"] a, header[data-testid="stHeader"] a span, header[data-testid="stHeader"] a p { color: #C8D3E0 !important; }
+header[data-testid="stHeader"] a[aria-current="page"], header[data-testid="stHeader"] a[aria-current="page"] * { color: #ffffff !important; }
+[data-testid="stToolbar"] *, [data-testid="stMainMenu"] * { color: var(--text) !important; }
+section[data-testid="stSidebar"], section[data-testid="stSidebar"] > div { background: #172030 !important; }
+section[data-testid="stSidebar"] { color: var(--text) !important; border-right: 1px solid var(--line) !important; }
+section[data-testid="stSidebar"] :is(p, span, label, li, h1, h2, h3, h4, h5, small, div[data-testid="stMarkdownContainer"]) { color: var(--text); }
+section[data-testid="stSidebar"] a, section[data-testid="stSidebar"] a * { color: #C8D3E0 !important; }
+[data-testid="stSidebarCollapseButton"] *, [data-testid="stSidebarCollapsedControl"] * { color: var(--text) !important; }
+/* text everywhere (custom-coloured spans keep their own colour because they set it themselves) */
+[data-testid="stMarkdownContainer"], [data-testid="stMarkdownContainer"] :is(p, li, ol, ul, td, th, blockquote) { color: var(--text); }
+.stApp :is(h1, h2, h3, h4, h5, h6) { color: var(--text); }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] * { color: var(--mut) !important; }
+[data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] *, .stApp label { color: var(--text) !important; }
+[data-testid="stMetricLabel"] *, [data-testid="stMetricValue"], [data-testid="stMetricValue"] * { color: var(--text) !important; }
+.katex, .katex * { color: var(--text); }
+/* expanders, tabs, inputs, buttons, tables */
+[data-testid="stExpander"] details, [data-testid="stExpander"] summary { background: var(--panel) !important; border-color: var(--line) !important; color: var(--text) !important; }
+[data-testid="stExpander"] summary *, [data-testid="stExpanderDetails"] { color: var(--text) !important; }
+.stTabs [data-baseweb="tab"], .stTabs [data-baseweb="tab"] * { color: #C8D3E0 !important; }
+.stTabs [aria-selected="true"], .stTabs [aria-selected="true"] * { color: var(--flow) !important; }
+.stApp input, .stApp textarea, .stApp [data-baseweb="select"] > div, .stApp [data-baseweb="input"] > div { background: var(--raised) !important; color: var(--text) !important; border-color: var(--line2) !important; }
+.stApp button[kind="secondary"], .stApp button[data-testid="stBaseButton-secondary"], .stApp [data-testid="stBaseButton-pills"], .stApp [data-testid="stBaseButton-segmented_control"] { background: var(--panel) !important; color: var(--text) !important; border-color: var(--line2) !important; }
+.stApp button[kind="secondary"] *, .stApp [data-testid="stBaseButton-pills"] *, .stApp [data-testid="stBaseButton-segmented_control"] * { color: var(--text) !important; }
+.stApp [data-testid="stBaseButton-segmented_controlActive"], .stApp [data-testid="stBaseButton-pillsActive"] { background: rgba(69,196,201,0.18) !important; color: #ffffff !important; border-color: var(--flow) !important; }
+.stApp [data-testid="stBaseButton-segmented_controlActive"] *, .stApp [data-testid="stBaseButton-pillsActive"] * { color: #ffffff !important; }
+[data-testid="stPageLink"] a, [data-testid="stPageLink"] a * { color: var(--text) !important; }
+.stApp [data-testid="stTable"] *, .stApp [data-testid="stDataFrame"] { color: var(--text) !important; }
+.stApp [data-testid="stAlert"] * { color: var(--text) !important; }
+/* the Mission Endeavour header strip */
+.mstrip .t { color: var(--text) !important; } .mstrip .t b { color: var(--gold) !important; } .mstrip .k { color: var(--gold) !important; }
+.fixed dt { color: var(--mut) !important; } .fixed dd { color: var(--text) !important; }
+.cp-head, .cp-head span { color: var(--text) !important; }
