@@ -1,0 +1,26 @@
+1) Textbook example (Çengel jet-engine diffuser)
+   mdot 78.76 kg/s (book 78.8), T2 303.01 K (book 303), V2 = 10.8 m/s
+   -> PASS
+2) Hand calculation (water)
+   V2 1.2500 vs hand 1.2500 m/s, P2 111.5258 vs hand 111.5258 kPa
+   -> PASS
+3) Mass & energy conservation, 400 random designs per fluid
+   water: max mass res 3.5e-16, max energy res 2.3e-10, failures 0, Sgen<0 0 | air: max mass res 2.1e-11, max energy res 4.0e-13, failures 0, Sgen<0 0
+   -> PASS
+4) Low-speed air vs incompressible formula
+   Cp 0.84394 vs incompressible 0.84375
+   -> PASS
+5) Second law (entropy generation)
+   eta = 1 -> 0.00e+00 kW/K, eta = 0.8 -> 0.0003 kW/K
+   -> PASS
+6) Solver-tolerance independence (air)
+   P2 spread 3.69e-07 kPa
+   -> PASS
+7) Flow-picture mass flow (attached and separated)
+   worst error 0.057 %
+   -> PASS
+8) Total pressure lost only when eta < 1
+   water: eta = 1 -> 0.0e+00 kPa, eta = 0.8 -> 2.3391 kPa | air: eta = 1 -> 1.4e-14 kPa, eta = 0.8 -> 1.1468 kPa
+   -> PASS
+
+SUMMARY: 8 of 8 checks PASS
