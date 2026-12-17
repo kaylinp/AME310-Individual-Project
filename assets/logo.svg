@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 40" width="236" height="40">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#45C4C9"/><stop offset="1" stop-color="#F0A946"/>
+    </linearGradient>
+  </defs>
+  <path d="M2 15.5 H12 L37 5 V35 L12 24.5 H2 Z" fill="url(#g)"/>
+  <path d="M4 20 H35" stroke="#131B26" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 2.2 5 2.2 3 2.2 2 2"/>
+  <path d="M4 17.8 H12.5 L35 10.2" fill="none" stroke="#131B26" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+  <path d="M4 22.2 H12.5 L35 29.8" fill="none" stroke="#131B26" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+  <text x="48" y="22" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#E6ECF3" letter-spacing="-0.2">Diffuser Lab</text>
+  <text x="48.5" y="35" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8" letter-spacing="0.3">AME 310 thermodynamics</text>
+</svg>
