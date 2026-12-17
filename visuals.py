@@ -35,7 +35,7 @@ def style(fig, title, sub=None, height=380):
     """Dark 'lab' look for every figure; the subtitle says how to read the graph."""
     text = f'<b>{title}</b>' + (f'<br><span style="font-size:12px;color:{MUT}">{sub}</span>' if sub else '')
     fig.update_layout(template='plotly_dark', height=height,
-                      title=dict(text=text, x=0.0, xanchor='left', y=0.97, yanchor='top', font=dict(size=15, family=FONT)),
+                      title=dict(text=text, x=0.0, xanchor='left', y=0.97, yanchor='top', font=dict(size=15, family=FONT, color=TXT)),
                       margin=dict(l=60, r=30, t=78 if sub else 50, b=50),
                       paper_bgcolor='rgba(0,0,0,0)', plot_bgcolor=BG,
                       font=dict(family=FONT, color=TXT, size=12),

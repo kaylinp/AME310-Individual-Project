@@ -240,7 +240,7 @@ def header(title, lede=None):
 
 
 def plot(fig, key=None):
-    st.plotly_chart(fig, config=vz.CFG, key=key)
+    st.plotly_chart(fig, config=vz.CFG, key=key, theme=None)   # keep the figure's own dark colours in any theme
 
 
 # ---------------------------------------------------------------------------------------------
